@@ -1685,7 +1685,7 @@
             "data": {
               "type": "tm.Process",
               "name": "1.0 Register\ndan Autentikasi",
-              "description": "",
+              "description": "Login, registrasi, perubahan profil, melihat pesanan pelanggan",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
