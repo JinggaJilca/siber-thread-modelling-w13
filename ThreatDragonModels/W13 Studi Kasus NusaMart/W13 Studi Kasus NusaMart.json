@@ -116,6 +116,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -199,7 +200,6 @@
               ]
             },
             "id": "e6a79af9-c7ed-4986-a343-e6b7f11c21aa",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Pengunjung",
@@ -233,6 +233,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -316,7 +317,6 @@
               ]
             },
             "id": "915ec4b0-b639-4cbb-92a5-cd2592ab6142",
-            "zIndex": 2,
             "data": {
               "type": "tm.Actor",
               "name": "Pelanggan",
@@ -350,6 +350,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -433,7 +434,6 @@
               ]
             },
             "id": "3659e783-18bf-443e-b8fc-434ad37d095c",
-            "zIndex": 3,
             "data": {
               "type": "tm.Actor",
               "name": "Staf Operasional",
@@ -467,6 +467,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -550,7 +551,6 @@
               ]
             },
             "id": "43a41c61-9293-412c-94dd-917593884871",
-            "zIndex": 4,
             "data": {
               "type": "tm.Actor",
               "name": "Administrator",
@@ -584,6 +584,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -667,7 +668,6 @@
               ]
             },
             "id": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
-            "zIndex": 5,
             "data": {
               "type": "tm.Process",
               "name": "Customer Web\nApplication",
@@ -704,6 +704,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -787,7 +788,6 @@
               ]
             },
             "id": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
-            "zIndex": 6,
             "data": {
               "type": "tm.Process",
               "name": "Admin Web\nDashboard",
@@ -824,6 +824,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -907,7 +908,6 @@
               ]
             },
             "id": "137576b1-d516-4e96-acba-8f95a9014865",
-            "zIndex": 7,
             "data": {
               "type": "tm.Process",
               "name": "Reverse Proxy /\nNginx ",
@@ -981,6 +981,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 9,
             "ports": {
               "groups": {
                 "top": {
@@ -1064,7 +1065,6 @@
               ]
             },
             "id": "126967f4-9cdc-41cb-a052-7e5899cb0659",
-            "zIndex": 9,
             "data": {
               "type": "tm.Store",
               "name": "D1 PostgreSQL Database",
@@ -1105,6 +1105,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 10,
             "ports": {
               "groups": {
                 "top": {
@@ -1188,7 +1189,6 @@
               ]
             },
             "id": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
-            "zIndex": 10,
             "data": {
               "type": "tm.Store",
               "name": "D2 Cloud Object Storage",
@@ -1204,6 +1204,110 @@
               "storesInventory": false,
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Request katalog &\ndetail produk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Request katalog &\ndetail produk"
+            ],
+            "id": "030602d0-84ce-4efe-a04b-d8a05deace43",
+            "source": {
+              "cell": "e6a79af9-c7ed-4986-a343-e6b7f11c21aa",
+              "port": "dd935f14-b12d-44d0-b919-a3627b572aea"
+            },
+            "target": {
+              "cell": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "vertices": [
+              {
+                "x": 340,
+                "y": 70
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Tampilan Request katalog\n& detail produk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Tampilan Request katalog\n& detail produk"
+            ],
+            "id": "1cf60604-96ed-4e4b-b8d6-6b18c7c93e70",
+            "source": {
+              "cell": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
+              "port": "28968e06-f325-44a6-a9c6-f7b79e8f6b5c"
+            },
+            "target": {
+              "cell": "e6a79af9-c7ed-4986-a343-e6b7f11c21aa",
+              "port": "dd935f14-b12d-44d0-b919-a3627b572aea"
+            },
+            "vertices": [
+              {
+                "x": 320,
+                "y": 160
+              }
+            ]
           },
           {
             "position": {
@@ -1226,6 +1330,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -1309,7 +1414,6 @@
               ]
             },
             "id": "22ead748-f5a2-4f40-b16a-76373456fe53",
-            "zIndex": 11,
             "data": {
               "type": "tm.Actor",
               "name": "Payment Gateway",
