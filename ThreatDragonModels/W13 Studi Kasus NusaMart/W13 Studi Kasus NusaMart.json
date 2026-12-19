@@ -1540,7 +1540,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Query & data produk, harga, stok",
+              "name": "Query & data produk,\nharga, stok",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1554,7 +1554,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Query & data produk, harga, stok"
+              "Query & data produk,\nharga, stok"
             ],
             "id": "5ac61083-a7f6-4a52-bfe0-0a126263e9b1",
             "source": {
@@ -1569,6 +1569,10 @@
               {
                 "x": 1520,
                 "y": 210
+              },
+              {
+                "x": 1690,
+                "y": 190
               },
               {
                 "x": 1730,
