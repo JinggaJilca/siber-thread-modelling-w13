@@ -91,8 +91,59 @@
               "y": -130
             },
             "target": {
-              "x": 2550,
-              "y": 1110
+              "x": 2530,
+              "y": 1350
+            },
+            "vertices": [
+              {
+                "x": 2530,
+                "y": 1020
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
             }
           },
           {
@@ -2727,8 +2778,16 @@
                 "y": 1080
               },
               {
-                "x": 2460,
+                "x": 2120,
                 "y": 1180
+              },
+              {
+                "x": 2440,
+                "y": 1180
+              },
+              {
+                "x": 2650,
+                "y": 1140
               },
               {
                 "x": 2990,
