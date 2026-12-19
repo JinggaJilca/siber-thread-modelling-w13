@@ -3135,6 +3135,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 18,
             "ports": {
               "groups": {
                 "top": {
@@ -3218,7 +3219,6 @@
               ]
             },
             "id": "020cb307-23ca-473b-b953-d9ac593650ed",
-            "zIndex": 18,
             "data": {
               "type": "tm.Actor",
               "name": "Email Transaksional",
@@ -3229,6 +3229,52 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 19,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Konfirmasi order\ndan Intruksi Pembayaran",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Konfirmasi order\ndan Intruksi Pembayaran"
+            ],
+            "id": "8934180c-95e6-4946-a1bf-3043672c6f51",
+            "source": {
+              "x": 1380,
+              "y": 600
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
             }
           }
         ]
