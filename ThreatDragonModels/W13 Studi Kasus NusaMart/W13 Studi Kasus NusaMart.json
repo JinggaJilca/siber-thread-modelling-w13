@@ -1,0 +1,47 @@
+{
+  "version": "2.6.2",
+  "release_version": "v1.0",
+  "released_at": "2026-11-20",
+  "summary": {
+    "title": "W13 Studi Kasus NusaMart",
+    "owner": "Jingga Jil Carissa",
+    "description": "NusaMart adalah UMKM ritel daring yang menjual produk fesyen, aksesori, dan perlengkapan \nrumah tangga ke pelanggan di Indonesia. Setelah semula bergantung pada media sosial dan \nmarketplace, perusahaan membangun platform e-commerce sendiri untuk mengelola katalog, \ntransaksi, pembayaran, dan pengiriman. Pertumbuhan pelanggan meningkatkan \nketergantungan pada sistem digital, sementara tim IT masih kecil. ",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [
+      {
+        "name": "Neista Arsha Javana"
+      },
+      {
+        "name": "Nayyara Aurelia Putri"
+      }
+    ],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "DFD Level 1 - Sistem NusaMart",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      },
+      {
+        "id": 1,
+        "title": "DFD Level 2 - Checkout dan Pembayaran (Proses 3.0)",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 2,
+    "reviewer": "Kharisma Monika Dian Pertiwi, S.Kom., M.Kom.",
+    "threatTop": 0
+  }
+}
