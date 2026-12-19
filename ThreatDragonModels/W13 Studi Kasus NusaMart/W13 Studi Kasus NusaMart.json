@@ -2006,58 +2006,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-04 Harga/stok,\norder & status transaksi",
-              "description": "Backend membaca harga dan stok dari database, menghitung nilai transaksi di sisi server, lalu menyimpan order berstatus Pending Payment serta memperbarui status transaksi",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-04 Harga/stok,\norder & status transaksi"
-            ],
-            "id": "350e9f3f-390a-4198-9b00-c8e021130e31",
-            "source": {
-              "x": 1380,
-              "y": 580
-            },
-            "target": {
-              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
-              "port": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
-            },
-            "vertices": [
-              {
-                "x": 1700,
-                "y": 550
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-05 Referensi order &\nnominal bayar",
               "description": "Backend mengirimkan referensi order dan jumlah pembayaran ke Payment Gateway eksternal (Virtual Account/QRIS)",
               "outOfScope": false,
@@ -2147,9 +2095,61 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04 Harga/stok,\norder & status transaksi",
+              "description": "Backend membaca harga dan stok dari database, menghitung nilai transaksi di sisi server, lalu menyimpan order berstatus Pending Payment serta memperbarui status transaksi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-04 Harga/stok,\norder & status transaksi"
+            ],
+            "id": "350e9f3f-390a-4198-9b00-c8e021130e31",
+            "source": {
+              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
+            },
+            "vertices": [
+              {
+                "x": 1700,
+                "y": 550
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 2775,
-              "y": 760
+              "x": 3075,
+              "y": 571
             },
             "size": {
               "width": 200,
@@ -2506,7 +2506,7 @@
           {
             "position": {
               "x": 1320,
-              "y": 580
+              "y": 600
             },
             "size": {
               "width": 130,
