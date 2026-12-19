@@ -2687,6 +2687,52 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Baca order & simpan\nstatus/resi",
+              "description": "Backend API membaca daftar pesanan yang sudah dibayar lalu memperbarui status pengiriman dan menyimpan nomor resi ke database privat",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Baca order & simpan\nstatus/resi"
+            ],
+            "id": "3f0b62a3-195c-4c2b-9c8d-4ab0a1b251a2",
+            "source": {
+              "cell": "4af9f0db-aee7-4a6b-9723-67bc9c9d50e4",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "207d0b42-cf9c-4913-8d13-b18eec363e54"
+            }
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
