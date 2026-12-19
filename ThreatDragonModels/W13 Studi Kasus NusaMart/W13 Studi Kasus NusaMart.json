@@ -1492,62 +1492,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTPS Respon",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "HTTPS Respon"
-            ],
-            "id": "32517554-ca7b-447f-902d-ed880f0e90eb",
-            "source": {
-              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
-              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
-            },
-            "target": {
-              "cell": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
-              "port": "b34282fc-c254-47ed-92e6-03aef42eaa3e"
-            },
-            "vertices": [
-              {
-                "x": 980,
-                "y": 327
-              },
-              {
-                "x": 780,
-                "y": 190
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Baca katalog produk publik",
               "description": "",
               "outOfScope": false,
@@ -1656,7 +1600,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "F-10 Ambil media produk",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1670,7 +1614,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "F-10 Ambil media produk"
             ],
             "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
             "source": {
@@ -1683,8 +1627,16 @@
             },
             "vertices": [
               {
-                "x": 1840,
-                "y": 300
+                "x": 1660,
+                "y": 250
+              },
+              {
+                "x": 1830,
+                "y": 290
+              },
+              {
+                "x": 2030,
+                "y": 410
               }
             ]
           },
