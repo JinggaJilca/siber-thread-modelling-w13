@@ -1427,7 +1427,11 @@
             },
             "vertices": [
               {
-                "x": 790,
+                "x": 730,
+                "y": 130
+              },
+              {
+                "x": 830,
                 "y": 130
               },
               {
@@ -2190,7 +2194,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP/S GET\ndashboard",
+              "name": "HTTP/S Request \nkatalog, stok, order & akun",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2204,7 +2208,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTP/S GET\ndashboard"
+              "HTTP/S Request \nkatalog, stok, order & akun"
             ],
             "id": "0a369ff8-e31a-4b31-810f-5f738e60f68a",
             "source": {
@@ -2269,16 +2273,24 @@
             },
             "vertices": [
               {
-                "x": 840,
-                "y": 630
+                "x": 1010,
+                "y": 490
               },
               {
-                "x": 720,
-                "y": 661
+                "x": 960,
+                "y": 540
+              },
+              {
+                "x": 850,
+                "y": 640
               },
               {
                 "x": 780,
                 "y": 661
+              },
+              {
+                "x": 660,
+                "y": 690
               }
             ]
           },
