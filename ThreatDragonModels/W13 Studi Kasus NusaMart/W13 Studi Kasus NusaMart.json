@@ -1462,7 +1462,32 @@
                 "x": 880,
                 "y": 210
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -1619,16 +1644,8 @@
             },
             "vertices": [
               {
-                "x": 1620,
-                "y": 230
-              },
-              {
                 "x": 1810,
                 "y": 270
-              },
-              {
-                "x": 2030,
-                "y": 410
               }
             ]
           },
