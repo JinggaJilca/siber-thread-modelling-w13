@@ -38,7 +38,7 @@
             "data": {
               "type": "tm.Boundary",
               "name": "Public network - Web/application zone",
-              "description": "Public network: browser pelanggan dan pengguna staf mengakses sistem melalui internet. \n\nWeb/application zone: reverse proxy dan Backend API pada server Linux; endpoint publik \nmenerima request pelanggan serta webhook dari provider eksternal. ",
+              "description": "Public network: browser pelanggan dan pengguna staf mengakses sistem melalui internet. \n\nWeb/application zone: reverse proxy dan Backend API pada server Linux; endpoint publik menerima request pelanggan serta webhook dari provider eksternal. ",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [],
@@ -66,6 +66,34 @@
                 "y": 680
               }
             ]
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Data zone - External service zone",
+              "description": "Data zone: PostgreSQL pada jaringan privat cloud, tidak memiliki IP publik; hanya jalur aplikasi/administrasi yang telah ditentukan dapat terkoneksi. \n\nExternal service zone: gateway pembayaran, penyedia ekspedisi, dan email service berada di luar pengendalian langsung NusaMart. \n",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Data zone - External service zone"
+            ],
+            "id": "cdf2db21-8e29-47ca-a10d-737c6fd0a271",
+            "source": {
+              "x": 2260,
+              "y": -130
+            },
+            "target": {
+              "x": 2250,
+              "y": 1110
+            }
           },
           {
             "position": {
@@ -892,6 +920,405 @@
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 8,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Web/application zone - Data zone",
+              "description": "Web/application zone: reverse proxy dan Backend API pada server Linux; endpoint publik menerima request pelanggan serta webhook dari provider eksternal. \n\nData zone: PostgreSQL pada jaringan privat cloud, tidak memiliki IP publik; hanya jalur aplikasi/administrasi yang telah ditentukan dapat terkoneksi.",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Web/application zone - Data zone"
+            ],
+            "id": "44e2b277-786e-4a03-8e96-a756c6ec42f0",
+            "source": {
+              "x": 1410,
+              "y": -110
+            },
+            "target": {
+              "x": 1410,
+              "y": 1090
+            },
+            "vertices": [
+              {
+                "x": 1410,
+                "y": 250
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 1840,
+              "y": 180
+            },
+            "size": {
+              "width": 210,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "D1 PostgreSQL Database"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
+                },
+                {
+                  "group": "right",
+                  "id": "02341808-04b5-455f-a79f-7499f6e22303"
+                },
+                {
+                  "group": "bottom",
+                  "id": "207d0b42-cf9c-4913-8d13-b18eec363e54"
+                },
+                {
+                  "group": "left",
+                  "id": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
+                }
+              ]
+            },
+            "id": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+            "zIndex": 9,
+            "data": {
+              "type": "tm.Store",
+              "name": "D1 PostgreSQL Database",
+              "description": "Akun, produk, order, pembayaran, alamat, status pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1850,
+              "y": 600
+            },
+            "size": {
+              "width": 190,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "D2 Cloud Object Storage"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
+                },
+                {
+                  "group": "right",
+                  "id": "02341808-04b5-455f-a79f-7499f6e22303"
+                },
+                {
+                  "group": "bottom",
+                  "id": "207d0b42-cf9c-4913-8d13-b18eec363e54"
+                },
+                {
+                  "group": "left",
+                  "id": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
+                }
+              ]
+            },
+            "id": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
+            "zIndex": 10,
+            "data": {
+              "type": "tm.Store",
+              "name": "D2 Cloud Object Storage",
+              "description": "Media dan foto produk ",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 2465,
+              "y": 576
+            },
+            "size": {
+              "width": 200,
+              "height": 70
+            },
+            "attrs": {
+              "text": {
+                "text": "Payment Gateway"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "70d720ef-e68e-43b6-92ee-e77eeeec511c"
+                },
+                {
+                  "group": "right",
+                  "id": "dd935f14-b12d-44d0-b919-a3627b572aea"
+                },
+                {
+                  "group": "bottom",
+                  "id": "9b278a47-cc1f-4e93-934c-b3363bb571ff"
+                },
+                {
+                  "group": "left",
+                  "id": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
+                }
+              ]
+            },
+            "id": "22ead748-f5a2-4f40-b16a-76373456fe53",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Payment Gateway",
+              "description": "Pembuatan transaksi dan webhook pembayaran",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
               "threats": []
             }
           }
