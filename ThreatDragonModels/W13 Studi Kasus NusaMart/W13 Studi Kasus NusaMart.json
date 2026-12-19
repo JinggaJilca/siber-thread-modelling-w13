@@ -2706,7 +2706,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Baca order & simpan\nstatus/resi",
+              "name": "F-04 Baca order & simpan\nstatus/resi",
               "description": "Backend API membaca daftar pesanan yang sudah dibayar lalu memperbarui status pengiriman dan menyimpan nomor resi ke database privat",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2720,7 +2720,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Baca order & simpan\nstatus/resi"
+              "F-04 Baca order & simpan\nstatus/resi"
             ],
             "id": "3f0b62a3-195c-4c2b-9c8d-4ab0a1b251a2",
             "source": {
