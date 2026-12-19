@@ -4746,6 +4746,52 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "55d2a49e-7992-403f-9f3e-82124ca49701",
+            "source": {
+              "cell": "fa735b3b-a6bd-4b45-bfaf-29e2e429fa5e"
+            },
+            "target": {
+              "cell": "54fe0006-927c-4d2d-a3ea-1f53035e7a66",
+              "port": "a820b6b8-635d-42ed-b399-b8466bbae82f"
+            },
+            "vertices": []
+          },
+          {
             "position": {
               "x": -625,
               "y": 28
@@ -6552,12 +6598,16 @@
             },
             "target": {
               "cell": "54fe0006-927c-4d2d-a3ea-1f53035e7a66",
-              "port": "a820b6b8-635d-42ed-b399-b8466bbae82f"
+              "port": "bf30d0b2-57e1-43bf-9932-a8d6531ce43e"
             },
             "vertices": [
               {
-                "x": -460,
-                "y": 480
+                "x": -560,
+                "y": 620
+              },
+              {
+                "x": -200,
+                "y": 620
               }
             ]
           }
