@@ -1324,8 +1324,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Request Tampilan",
-              "description": "",
+              "name": "F-01 Kredensial login\ndan permintaan sesi",
+              "description": "Pelanggan melakukan registrasi (nama, email, telepon, password), login, pembaruan profil, dan pengelolaan alamat pengiriman melalui HTTPS melewati Trust Boundary Public Network → Web/Application Zone.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1338,7 +1338,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Request Tampilan"
+              "F-01 Kredensial login\ndan permintaan sesi"
             ],
             "id": "8f8f676d-6eec-4e30-8501-24e136c6aeb4",
             "source": {
@@ -1462,112 +1462,7 @@
                 "x": 880,
                 "y": 210
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -1589,7 +1484,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Baca katalog produk publik",
+              "name": "Baca katalog\nproduk publik",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1603,7 +1498,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Baca katalog produk publik"
+              "Baca katalog\nproduk publik"
             ],
             "id": "e86b54d8-2cc3-47f2-aa20-f02630b1486c",
             "source": {
@@ -2377,6 +2272,62 @@
               "privilegeLevel": "",
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 16,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Sesi",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Sesi"
+            ],
+            "id": "c4ba4593-c242-4f73-bb27-21bf2d8a1c11",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
+            },
+            "vertices": [
+              {
+                "x": 1035,
+                "y": 120
+              },
+              {
+                "x": 1140,
+                "y": 40
+              }
+            ]
           }
         ]
       },
