@@ -1932,62 +1932,59 @@
             "target": {
               "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-03 Keranjang, alamat\n& checkout",
+              "description": "Pelanggan terautentikasi mengirimkan isi keranjang, jumlah barang, alamat pengiriman, dan permintaan checkout melalui HTTPS ke Backend API",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-03 Keranjang, alamat\n& checkout"
+            ],
+            "id": "ef790d05-85db-407e-8237-869d410e4382",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "b34282fc-c254-47ed-92e6-03aef42eaa3e"
+            },
+            "target": {
+              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "vertices": [
+              {
+                "x": 1270,
+                "y": 470
+              }
+            ]
           },
           {
             "position": {
