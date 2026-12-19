@@ -1708,7 +1708,7 @@
             },
             "attrs": {
               "text": {
-                "text": "2.0 Katalog\ndan Persediaan"
+                "text": "2.0 Katalog\ndan Persediaan\nAdmin"
               },
               "body": {
                 "stroke": "#333333",
@@ -1804,8 +1804,8 @@
             "zIndex": 13,
             "data": {
               "type": "tm.Process",
-              "name": "2.0 Katalog\ndan Persediaan",
-              "description": "",
+              "name": "2.0 Katalog\ndan Persediaan\nAdmin",
+              "description": "Detail katalog publik (desc, harga, stok, kategori, gambar)",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1925,7 +1925,7 @@
             "data": {
               "type": "tm.Process",
               "name": "3.0 Checkout\ndan Pemesanan",
-              "description": "",
+              "description": "Membaca harga dan stok lalu menghitung nilai transaksi, request pembayaran",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2045,7 +2045,7 @@
             "data": {
               "type": "tm.Process",
               "name": "4.0 Pemrosesan\ndan Pengiriman",
-              "description": "",
+              "description": "Pengelolaan pesanan yang sudah dibayar, menyimpan nomor resi, status pengiriman",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
