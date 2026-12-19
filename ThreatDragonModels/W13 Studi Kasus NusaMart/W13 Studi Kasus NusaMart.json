@@ -2765,6 +2765,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Respons manajemen\nakun & laporan",
+              "description": "Backend mengembalikan status perubahan akun/konfigurasi, data laporan operasional, dan informasi administratif",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Respons manajemen\nakun & laporan"
+            ],
+            "id": "021989e8-9071-4207-b4c8-7627e1b73623",
+            "source": {
+              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            },
+            "target": {
+              "cell": "43a41c61-9293-412c-94dd-917593884871",
+              "port": "9b278a47-cc1f-4e93-934c-b3363bb571ff"
+            },
+            "vertices": [
+              {
+                "x": 390,
+                "y": 800
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
