@@ -2037,8 +2037,12 @@
             },
             "vertices": [
               {
-                "x": 1120,
-                "y": 750
+                "x": 1100,
+                "y": 880
+              },
+              {
+                "x": 1000,
+                "y": 650
               }
             ]
           },
@@ -3609,6 +3613,52 @@
             "target": {
               "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 20,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-09 Pemrosesan\norder berbayar",
+              "description": "Staf operasional memproses pesanan yang status pembayarannya sudah lunas untuk dilanjutkan ke tahap pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-09 Pemrosesan\norder berbayar"
+            ],
+            "id": "34f74660-24b8-4a1a-b0e9-9a8bca760517",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            },
+            "target": {
+              "cell": "4af9f0db-aee7-4a6b-9723-67bc9c9d50e4",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
             }
           }
         ]
