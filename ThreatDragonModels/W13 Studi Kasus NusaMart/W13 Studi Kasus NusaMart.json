@@ -2430,7 +2430,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "HTTP/S GET Protokol",
+              "name": "HTTP/S GET\ndashboard",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2444,7 +2444,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "HTTP/S GET Protokol"
+              "HTTP/S GET\ndashboard"
             ],
             "id": "0a369ff8-e31a-4b31-810f-5f738e60f68a",
             "source": {
@@ -2457,8 +2457,8 @@
             },
             "vertices": [
               {
-                "x": 760,
-                "y": 570
+                "x": 690,
+                "y": 580
               }
             ]
           },
@@ -2482,7 +2482,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Respons dashboard",
+              "name": "HTTP/S Response Dashboard",
               "description": "Respons HTTPS berisi status perubahan data, daftar pesanan/resi, laporan operasional, dan data manajemen akun yang dikembalikan ke dashboard internal",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2496,21 +2496,29 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Respons dashboard"
+              "HTTP/S Response Dashboard"
             ],
             "id": "304a1426-3edb-4380-a227-2e64fd533e05",
             "source": {
-              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "28968e06-f325-44a6-a9c6-f7b79e8f6b5c"
             },
             "target": {
-              "cell": "3659e783-18bf-443e-b8fc-434ad37d095c",
-              "port": "9b278a47-cc1f-4e93-934c-b3363bb571ff"
+              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
             },
             "vertices": [
               {
-                "x": 270,
-                "y": 606
+                "x": 840,
+                "y": 630
+              },
+              {
+                "x": 720,
+                "y": 661
+              },
+              {
+                "x": 780,
+                "y": 661
               }
             ]
           },
