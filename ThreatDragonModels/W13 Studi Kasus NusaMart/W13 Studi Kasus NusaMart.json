@@ -2411,6 +2411,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTP/S GET Protokol",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTP/S GET Protokol"
+            ],
+            "id": "0a369ff8-e31a-4b31-810f-5f738e60f68a",
+            "source": {
+              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "port": "b34282fc-c254-47ed-92e6-03aef42eaa3e"
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "28968e06-f325-44a6-a9c6-f7b79e8f6b5c"
+            },
+            "vertices": [
+              {
+                "x": 760,
+                "y": 570
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
