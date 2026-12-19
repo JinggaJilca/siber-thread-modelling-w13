@@ -2044,17 +2044,7 @@
                 "x": 1830,
                 "y": 870
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2152,7 +2142,13 @@
             "target": {
               "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
-            }
+            },
+            "vertices": [
+              {
+                "x": 1120,
+                "y": 750
+              }
+            ]
           },
           {
             "shape": "flow",
