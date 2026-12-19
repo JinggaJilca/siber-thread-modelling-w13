@@ -1078,7 +1078,7 @@
           },
           {
             "position": {
-              "x": 2000,
+              "x": 1990,
               "y": 600
             },
             "size": {
@@ -2039,9 +2039,117 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-05 Referensi order &\nnominal bayar",
+              "description": "Backend mengirimkan referensi order dan jumlah pembayaran ke Payment Gateway eksternal (Virtual Account/QRIS)",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-05 Referensi order &\nnominal bayar"
+            ],
+            "id": "3bf27163-4d25-4770-b8db-abda8f32a153",
+            "source": {
+              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "target": {
+              "cell": "22ead748-f5a2-4f40-b16a-76373456fe53",
+              "port": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
+            },
+            "vertices": [
+              {
+                "x": 2020,
+                "y": 795
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-06 Webhook\nstatus pembayaran",
+              "description": "Payment Gateway mengirimkan notifikasi webhook status pembayaran dan referensi transaksi ke endpoint publik NusaMart untuk memperbarui status order",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-06 Webhook\nstatus pembayaran"
+            ],
+            "id": "4d0dd471-b6a8-4fcf-8a95-0c72386b260b",
+            "source": {
+              "cell": "22ead748-f5a2-4f40-b16a-76373456fe53",
+              "port": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
+            },
+            "target": {
+              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "vertices": [
+              {
+                "x": 2080,
+                "y": 880
+              },
+              {
+                "x": 1680,
+                "y": 790
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 3075,
-              "y": 571
+              "x": 2775,
+              "y": 760
             },
             "size": {
               "width": 200,
@@ -2686,6 +2794,123 @@
                 "y": 130
               }
             ]
+          },
+          {
+            "position": {
+              "x": 2775,
+              "y": 920.0000000000003
+            },
+            "size": {
+              "width": 200,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Shipping Provider API"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4fd1226d-6463-4e72-8fa0-fc558eeac83e"
+                },
+                {
+                  "group": "right",
+                  "id": "2d3ad7c7-25dd-471a-8407-7333e0cd7960"
+                },
+                {
+                  "group": "bottom",
+                  "id": "e201559a-84a6-4cb9-b486-8e13aea737f7"
+                },
+                {
+                  "group": "left",
+                  "id": "d3bcf2ca-1f28-47f4-9e3c-0f567a95f8c1"
+                }
+              ]
+            },
+            "id": "f88dc33c-8c03-49fa-bc30-e6008742b1b3",
+            "zIndex": 17,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Shipping Provider API",
+              "description": "Permintaan pengiriman dan referensi resi",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
           }
         ]
       },
