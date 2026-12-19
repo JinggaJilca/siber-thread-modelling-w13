@@ -1998,17 +1998,7 @@
                 "x": 2690,
                 "y": 1100
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2350,8 +2340,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Tampilan dashboard",
-              "description": "",
+              "name": "Respons status katalog,\norder & resi",
+              "description": "Backend mengembalikan konfirmasi perubahan katalog/stok, daftar pesanan, dan status resi ke browser staf operasional",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2364,7 +2354,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Tampilan dashboard"
+              "Respons status katalog,\norder & resi"
             ],
             "id": "add53252-dc32-4ebc-a322-507aa9d8ceae",
             "source": {
@@ -2380,7 +2370,17 @@
                 "x": 290,
                 "y": 600
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
