@@ -2037,10 +2037,24 @@
             },
             "vertices": [
               {
-                "x": 2010,
-                "y": 910
+                "x": 2280,
+                "y": 870
+              },
+              {
+                "x": 1830,
+                "y": 870
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
