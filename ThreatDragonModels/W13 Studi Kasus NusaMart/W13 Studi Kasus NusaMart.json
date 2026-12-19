@@ -1696,7 +1696,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Pengelolaan akun",
+              "name": "Pengelolaan\nakun",
               "description": "Mengubah isi profil dan pengelolaan alamat pengiriman pengguna",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1710,7 +1710,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Pengelolaan akun"
+              "Pengelolaan\nakun"
             ],
             "id": "5562bede-9922-473e-965f-5c6ce2ee89ec",
             "source": {
@@ -1723,10 +1723,56 @@
             },
             "vertices": [
               {
-                "x": 1010,
-                "y": 40
+                "x": 1070,
+                "y": 70
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "292b254b-10c4-448f-a973-b08d2649b7ed",
+            "source": {
+              "x": 950,
+              "y": -40
+            },
+            "target": {
+              "x": 1050,
+              "y": 60
+            }
           },
           {
             "position": {
@@ -2323,6 +2369,52 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 16,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Registrasi",
+              "description": "Pengguna mengisi nama, email, telepon, password",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Registrasi"
+            ],
+            "id": "83b51e0c-253f-48e4-adbf-1b641a84649e",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
             }
           }
         ]
