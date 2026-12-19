@@ -1965,7 +1965,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "F-11 Notifikasi order\n& pembayaran",
-              "description": "Backend mengirimkan email konfirmasi pesanan dan status pembayaran ke pelanggan melalui layanan email transaksional eksternal",
+              "description": "Backend API mengirimkan email notifikasi status pengiriman dan nomor resi kepada pelanggan melalui layanan email transaksional",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1998,7 +1998,17 @@
                 "x": 2690,
                 "y": 1100
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
