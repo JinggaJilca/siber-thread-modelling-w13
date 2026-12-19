@@ -2010,62 +2010,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-06 Webhook\nstatus pembayaran",
-              "description": "Payment Gateway mengirimkan notifikasi webhook status pembayaran dan referensi transaksi ke endpoint publik NusaMart untuk memperbarui status order",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-06 Webhook\nstatus pembayaran"
-            ],
-            "id": "4d0dd471-b6a8-4fcf-8a95-0c72386b260b",
-            "source": {
-              "cell": "22ead748-f5a2-4f40-b16a-76373456fe53",
-              "port": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
-            },
-            "target": {
-              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
-              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
-            },
-            "vertices": [
-              {
-                "x": 2280,
-                "y": 870
-              },
-              {
-                "x": 1830,
-                "y": 870
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-11 Notifikasi order\n& pembayaran",
               "description": "Backend mengirimkan email konfirmasi pesanan dan status pembayaran ke pelanggan melalui layanan email transaksional eksternal",
               "outOfScope": false,
