@@ -1837,6 +1837,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Katalog, stok dan\nfoto produk",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Katalog, stok dan\nfoto produk"
+            ],
+            "id": "e5035d04-26a5-4492-89c2-ce13dcc34809",
+            "source": {
+              "x": 1380,
+              "y": 250
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "vertices": [
+              {
+                "x": 1180,
+                "y": 327
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
