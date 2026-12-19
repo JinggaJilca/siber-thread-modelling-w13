@@ -3884,7 +3884,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Trust Boundary",
+              "name": "Public Network - Application Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -3892,7 +3892,7 @@
               "containedElements": []
             },
             "labels": [
-              "Trust Boundary"
+              "Public Network - Application Zone"
             ],
             "id": "6e5688c0-68a5-4194-9afb-b690a8b4ea59",
             "source": {
@@ -3913,7 +3913,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Trust Boundary",
+              "name": "Application Zone - Data Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -3921,7 +3921,7 @@
               "containedElements": []
             },
             "labels": [
-              "Trust Boundary"
+              "Application Zone - Data Zone"
             ],
             "id": "fcf2d861-e5a9-4138-822a-b041fe880593",
             "source": {
@@ -4704,7 +4704,7 @@
             },
             "vertices": [
               {
-                "x": -260,
+                "x": -270,
                 "y": 500
               }
             ]
@@ -5569,7 +5569,7 @@
           },
           {
             "position": {
-              "x": -352,
+              "x": -252,
               "y": 48
             },
             "size": {
@@ -5693,7 +5693,7 @@
           },
           {
             "position": {
-              "x": -342,
+              "x": -252,
               "y": 205
             },
             "size": {
@@ -5817,7 +5817,7 @@
           },
           {
             "position": {
-              "x": -342,
+              "x": -252,
               "y": 365
             },
             "size": {
@@ -5941,7 +5941,7 @@
           },
           {
             "position": {
-              "x": -352,
+              "x": -252,
               "y": 823
             },
             "size": {
@@ -6065,8 +6065,8 @@
           },
           {
             "position": {
-              "x": -77,
-              "y": 440
+              "x": 123,
+              "y": 442
             },
             "size": {
               "width": 112.5,
@@ -6188,7 +6188,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Trust Boundary",
+              "name": "Data Zone - External Service Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -6196,23 +6196,23 @@
               "containedElements": []
             },
             "labels": [
-              "Trust Boundary"
+              "Data Zone - External Service Zone"
             ],
             "id": "3ea4a266-c22d-41cd-b83f-b4f029fc538b",
             "source": {
-              "x": -180,
+              "x": 0,
               "y": 30
             },
             "target": {
-              "x": -180,
+              "x": 0,
               "y": 800
             },
             "vertices": []
           },
           {
             "position": {
-              "x": -97,
-              "y": 888
+              "x": 123,
+              "y": 848
             },
             "size": {
               "width": 112.5,
