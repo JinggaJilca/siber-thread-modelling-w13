@@ -2664,8 +2664,8 @@
             ],
             "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
             "source": {
-              "x": 1380,
-              "y": 250
+              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
             },
             "target": {
               "cell": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
@@ -2673,28 +2673,14 @@
             },
             "vertices": [
               {
-                "x": 1630,
+                "x": 1690,
                 "y": 250
               },
               {
-                "x": 1800,
-                "y": 290
-              },
-              {
-                "x": 1890,
+                "x": 1950,
                 "y": 340
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "position": {
