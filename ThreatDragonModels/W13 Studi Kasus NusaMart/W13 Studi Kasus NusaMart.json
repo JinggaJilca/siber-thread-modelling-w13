@@ -2793,8 +2793,8 @@
           },
           {
             "position": {
-              "x": 2775,
-              "y": 920.0000000000003
+              "x": 3075,
+              "y": 810.0000000000003
             },
             "size": {
               "width": 200,
@@ -2900,6 +2900,123 @@
               "type": "tm.Actor",
               "name": "Shipping Provider API",
               "description": "Permintaan pengiriman dan referensi resi",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 3075,
+              "y": 1030
+            },
+            "size": {
+              "width": 200,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Email Transaksional"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "7012e356-5bf4-49ef-a4eb-b3789de238b1"
+                },
+                {
+                  "group": "right",
+                  "id": "3fb6fb2f-0296-44fb-aa0f-9f143844ec8f"
+                },
+                {
+                  "group": "bottom",
+                  "id": "71d7dac1-d141-48d7-88da-83b29d5e342f"
+                },
+                {
+                  "group": "left",
+                  "id": "186630c4-ef11-4b64-ad7c-61113c3a3a19"
+                }
+              ]
+            },
+            "id": "020cb307-23ca-473b-b953-d9ac593650ed",
+            "zIndex": 18,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Email Transaksional",
+              "description": "Email notifikasi transaksi",
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
