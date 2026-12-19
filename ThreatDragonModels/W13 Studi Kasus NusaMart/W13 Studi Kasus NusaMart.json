@@ -1376,8 +1376,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Akses Browser",
-              "description": "",
+              "name": "Respons sesi, profil &\nriwayat order",
+              "description": "Backend mengembalikan token/sesi autentikasi, data profil/alamat milik pelanggan sendiri, serta riwayat pesanan ke browser.",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1390,7 +1390,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Akses Browser"
+              "Respons sesi, profil &\nriwayat order"
             ],
             "id": "7ffdd7c4-0321-496f-a19b-640b300c4b74",
             "source": {
@@ -1404,6 +1404,10 @@
             "vertices": [
               {
                 "x": 350,
+                "y": 320
+              },
+              {
+                "x": 320,
                 "y": 320
               }
             ]
@@ -1777,6 +1781,58 @@
               {
                 "x": 1210,
                 "y": 130
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-02 Validasi akun, sesi & profil",
+              "description": "Backend memvalidasi kredensial akun (salted hash password) serta membaca/memperbarui data sesi, profil, dan alamat pelanggan di zona privat",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-02 Validasi akun, sesi & profil"
+            ],
+            "id": "3c162d8e-bf99-404e-aa45-8580919837f0",
+            "source": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
+            },
+            "vertices": [
+              {
+                "x": 1820,
+                "y": 20
               }
             ]
           },
