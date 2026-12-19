@@ -1588,7 +1588,7 @@
             },
             "attrs": {
               "text": {
-                "text": "1.0 Register\ndan Autentikasi"
+                "text": "1.0\nRegister\ndan Autentikasi"
               },
               "body": {
                 "stroke": "#333333",
@@ -1684,7 +1684,7 @@
             "zIndex": 12,
             "data": {
               "type": "tm.Process",
-              "name": "1.0 Register\ndan Autentikasi",
+              "name": "1.0\nRegister\ndan Autentikasi",
               "description": "Login, registrasi, perubahan profil, melihat pesanan pelanggan",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1708,7 +1708,7 @@
             },
             "attrs": {
               "text": {
-                "text": "2.0 Katalog\ndan Persediaan\nAdmin"
+                "text": "2.0\nKatalog\ndan Persediaan\nAdmin"
               },
               "body": {
                 "stroke": "#333333",
@@ -1804,7 +1804,7 @@
             "zIndex": 13,
             "data": {
               "type": "tm.Process",
-              "name": "2.0 Katalog\ndan Persediaan\nAdmin",
+              "name": "2.0\nKatalog\ndan Persediaan\nAdmin",
               "description": "Detail katalog publik (desc, harga, stok, kategori, gambar)",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1828,7 +1828,7 @@
             },
             "attrs": {
               "text": {
-                "text": "3.0 Checkout\ndan Pemesanan"
+                "text": "3.0\nCheckout\ndan Pemesanan"
               },
               "body": {
                 "stroke": "#333333",
@@ -1924,7 +1924,7 @@
             "zIndex": 14,
             "data": {
               "type": "tm.Process",
-              "name": "3.0 Checkout\ndan Pemesanan",
+              "name": "3.0\nCheckout\ndan Pemesanan",
               "description": "Membaca harga dan stok lalu menghitung nilai transaksi, request pembayaran",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1948,7 +1948,7 @@
             },
             "attrs": {
               "text": {
-                "text": "4.0 Pemrosesan\ndan Pengiriman"
+                "text": "4.0\nPemrosesan\ndan Pengiriman"
               },
               "body": {
                 "stroke": "#333333",
@@ -2044,7 +2044,7 @@
             "zIndex": 15,
             "data": {
               "type": "tm.Process",
-              "name": "4.0 Pemrosesan\ndan Pengiriman",
+              "name": "4.0\nPemrosesan\ndan Pengiriman",
               "description": "Pengelolaan pesanan yang sudah dibayar, menyimpan nomor resi, status pengiriman",
               "outOfScope": false,
               "isTrustBoundary": false,
