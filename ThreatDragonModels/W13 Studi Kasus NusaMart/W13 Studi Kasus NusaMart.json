@@ -30,40 +30,6 @@
         "version": "2.6.2",
         "cells": [
           {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
-              "name": "Data zone - External service zone",
-              "description": "Data zone: PostgreSQL pada jaringan privat cloud, tidak memiliki IP publik; hanya jalur aplikasi/administrasi yang telah ditentukan dapat terkoneksi. \n\nExternal service zone: gateway pembayaran, penyedia ekspedisi, dan email service berada di luar pengendalian langsung NusaMart. \n",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "Data zone - External service zone"
-            ],
-            "id": "cdf2db21-8e29-47ca-a10d-737c6fd0a271",
-            "source": {
-              "x": 2560,
-              "y": -130
-            },
-            "target": {
-              "x": 2530,
-              "y": 1350
-            },
-            "vertices": [
-              {
-                "x": 2530,
-                "y": 1020
-              }
-            ]
-          },
-          {
             "position": {
               "x": 70,
               "y": 40
@@ -3863,6 +3829,40 @@
               {
                 "x": 618,
                 "y": 1050
+              }
+            ]
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 22,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Data zone - External service zone",
+              "description": "Data zone: PostgreSQL pada jaringan privat cloud, tidak memiliki IP publik; hanya jalur aplikasi/administrasi yang telah ditentukan dapat terkoneksi. \n\nExternal service zone: gateway pembayaran, penyedia ekspedisi, dan email service berada di luar pengendalian langsung NusaMart. \n",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Data zone - External service zone"
+            ],
+            "id": "cdf2db21-8e29-47ca-a10d-737c6fd0a271",
+            "source": {
+              "x": 2530,
+              "y": -110
+            },
+            "target": {
+              "x": 2530,
+              "y": 1350
+            },
+            "vertices": [
+              {
+                "x": 2530,
+                "y": 1020
               }
             ]
           }
