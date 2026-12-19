@@ -2010,62 +2010,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Status pengiriman & nomor resi",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Status pengiriman & nomor resi"
-            ],
-            "id": "1ea5717d-5b75-48d0-9d15-40614c77b372",
-            "source": {
-              "x": 1380,
-              "y": 940
-            },
-            "target": {
-              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
-              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
-            },
-            "vertices": [
-              {
-                "x": 1100,
-                "y": 880
-              },
-              {
-                "x": 1000,
-                "y": 650
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-08 Nomor resi &\nstatus pengiriman",
               "description": "",
               "outOfScope": false,
@@ -2687,6 +2631,62 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Status pengiriman & nomor resi",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Status pengiriman & nomor resi"
+            ],
+            "id": "1ea5717d-5b75-48d0-9d15-40614c77b372",
+            "source": {
+              "cell": "4af9f0db-aee7-4a6b-9723-67bc9c9d50e4",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            },
+            "vertices": [
+              {
+                "x": 1100,
+                "y": 880
+              },
+              {
+                "x": 1000,
+                "y": 650
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
@@ -3165,8 +3165,8 @@
           },
           {
             "position": {
-              "x": 1320,
-              "y": 940.0000000000003
+              "x": 1340,
+              "y": 920
             },
             "size": {
               "width": 130,
