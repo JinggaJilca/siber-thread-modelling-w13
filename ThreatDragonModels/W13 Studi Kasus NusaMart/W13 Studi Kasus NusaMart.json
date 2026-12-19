@@ -2340,68 +2340,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Respons status katalog,\norder & resi",
-              "description": "Backend mengembalikan konfirmasi perubahan katalog/stok, daftar pesanan, dan status resi ke browser staf operasional",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Respons status katalog,\norder & resi"
-            ],
-            "id": "add53252-dc32-4ebc-a322-507aa9d8ceae",
-            "source": {
-              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
-              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
-            },
-            "target": {
-              "cell": "3659e783-18bf-443e-b8fc-434ad37d095c",
-              "port": "9b278a47-cc1f-4e93-934c-b3363bb571ff"
-            },
-            "vertices": [
-              {
-                "x": 290,
-                "y": 600
-              }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-09 Perubahan katalog,\nstok & data produk",
               "description": "Permintaan perubahan deskripsi, harga, stok, dan kategori produk",
               "outOfScope": false,
@@ -2753,6 +2691,58 @@
               {
                 "x": 2990,
                 "y": 1030
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Respons status katalog,\norder & resi",
+              "description": "Backend mengembalikan konfirmasi perubahan katalog/stok, daftar pesanan, dan status resi ke browser staf operasional",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Respons status katalog,\norder & resi"
+            ],
+            "id": "add53252-dc32-4ebc-a322-507aa9d8ceae",
+            "source": {
+              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "port": "28968e06-f325-44a6-a9c6-f7b79e8f6b5c"
+            },
+            "target": {
+              "cell": "3659e783-18bf-443e-b8fc-434ad37d095c",
+              "port": "9b278a47-cc1f-4e93-934c-b3363bb571ff"
+            },
+            "vertices": [
+              {
+                "x": 290,
+                "y": 600
               }
             ]
           },
