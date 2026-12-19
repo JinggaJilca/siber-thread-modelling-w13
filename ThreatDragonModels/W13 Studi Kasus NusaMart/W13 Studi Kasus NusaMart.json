@@ -1897,7 +1897,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1908,13 +1908,13 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Sesi Profil",
-              "description": "Mengembalikan sesi pengguna",
+              "name": "Validasi akun/sesi/profil",
+              "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1922,7 +1922,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Sesi Profil"
+              "Validasi akun/sesi/profil"
             ],
             "id": "3b8c1c1a-eefe-4b3c-9fd2-60ce126d53bc",
             "source": {
