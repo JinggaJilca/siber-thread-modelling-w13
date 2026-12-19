@@ -37,44 +37,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Public network - Web/application zone",
-              "description": "Public network: browser pelanggan dan pengguna staf mengakses sistem melalui internet. \n\nWeb/application zone: reverse proxy dan Backend API pada server Linux; endpoint publik menerima request pelanggan serta webhook dari provider eksternal. ",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              "Public network - Web/application zone"
-            ],
-            "id": "7bc2a2e4-cfeb-48ac-a07c-e3ac7d9beea5",
-            "source": {
-              "x": 618,
-              "y": 40
-            },
-            "target": {
-              "x": 620,
-              "y": 1090
-            },
-            "vertices": [
-              {
-                "x": 618,
-                "y": -30
-              },
-              {
-                "x": 618,
-                "y": 680
-              }
-            ]
-          },
-          {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": -1,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
               "name": "Data zone - External service zone",
               "description": "Data zone: PostgreSQL pada jaringan privat cloud, tidak memiliki IP publik; hanya jalur aplikasi/administrasi yang telah ditentukan dapat terkoneksi. \n\nExternal service zone: gateway pembayaran, penyedia ekspedisi, dan email service berada di luar pengendalian langsung NusaMart. \n",
               "isTrustBoundary": true,
@@ -953,8 +915,8 @@
               "y": -110
             },
             "target": {
-              "x": 1560,
-              "y": 1090
+              "x": 1570,
+              "y": 1340
             },
             "vertices": []
           },
@@ -3720,6 +3682,44 @@
               "cell": "4af9f0db-aee7-4a6b-9723-67bc9c9d50e4",
               "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
             }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 21,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Public network - Web/application zone",
+              "description": "Public network: browser pelanggan dan pengguna staf mengakses sistem melalui internet. \n\nWeb/application zone: reverse proxy dan Backend API pada server Linux; endpoint publik menerima request pelanggan serta webhook dari provider eksternal. ",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Public network - Web/application zone"
+            ],
+            "id": "7bc2a2e4-cfeb-48ac-a07c-e3ac7d9beea5",
+            "source": {
+              "x": 618,
+              "y": 40
+            },
+            "target": {
+              "x": 620,
+              "y": 1320
+            },
+            "vertices": [
+              {
+                "x": 618,
+                "y": -30
+              },
+              {
+                "x": 618,
+                "y": 1050
+              }
+            ]
           }
         ]
       },
