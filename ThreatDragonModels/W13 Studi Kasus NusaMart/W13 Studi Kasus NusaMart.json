@@ -1600,58 +1600,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-10 Ambil media produk",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-10 Ambil media produk"
-            ],
-            "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
-            "source": {
-              "x": 1380,
-              "y": 250
-            },
-            "target": {
-              "cell": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
-              "port": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
-            },
-            "vertices": [
-              {
-                "x": 1810,
-                "y": 270
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "HTTP/S Response",
               "description": "Mengembalikan tampilan katalog publik untuk pengunjung",
               "outOfScope": false,
@@ -2677,6 +2625,76 @@
                 "y": 360
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-10 Ambil media produk",
+              "description": "Backend API mengunggah atau mengambil foto/media produk dari cloud object storage",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-10 Ambil media produk"
+            ],
+            "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
+            "source": {
+              "x": 1380,
+              "y": 250
+            },
+            "target": {
+              "cell": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
+              "port": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
+            },
+            "vertices": [
+              {
+                "x": 1630,
+                "y": 250
+              },
+              {
+                "x": 1800,
+                "y": 290
+              },
+              {
+                "x": 1890,
+                "y": 340
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "position": {
