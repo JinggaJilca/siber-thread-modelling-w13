@@ -2605,7 +2605,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "F-08 Nomor resi &\nstatus pengiriman",
-              "description": "",
+              "description": "API ekspedisi mengembalikan nomor resi dan informasi pengiriman ke Backend API untuk disimpan dan ditampilkan ke dashboard/pelanggan",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
