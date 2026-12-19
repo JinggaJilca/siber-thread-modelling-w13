@@ -1376,7 +1376,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Respons sesi, profil &\nriwayat order",
+              "name": "Respons sesi, profil &\nriwayat order, status\npengiriman & nomor resi",
               "description": "Backend mengembalikan token/sesi autentikasi, data profil/alamat milik pelanggan sendiri, serta riwayat pesanan ke browser.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1390,7 +1390,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Respons sesi, profil &\nriwayat order"
+              "Respons sesi, profil &\nriwayat order, status\npengiriman & nomor resi"
             ],
             "id": "7ffdd7c4-0321-496f-a19b-640b300c4b74",
             "source": {
@@ -2193,6 +2193,52 @@
                 "y": 1060
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Status pengiriman & nomor resi",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Status pengiriman & nomor resi"
+            ],
+            "id": "1ea5717d-5b75-48d0-9d15-40614c77b372",
+            "source": {
+              "x": 1380,
+              "y": 940
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            }
           },
           {
             "position": {
