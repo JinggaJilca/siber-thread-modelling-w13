@@ -1519,12 +1519,172 @@
             },
             "vertices": [
               {
-                "x": 900,
-                "y": 230
+                "x": 980,
+                "y": 327
               },
               {
-                "x": 750,
+                "x": 780,
                 "y": 190
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Baca katalog produk publik",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Baca katalog produk publik"
+            ],
+            "id": "e86b54d8-2cc3-47f2-aa20-f02630b1486c",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "vertices": [
+              {
+                "x": 1180,
+                "y": 250
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Query & data produk, harga, stok",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Query & data produk, harga, stok"
+            ],
+            "id": "5ac61083-a7f6-4a52-bfe0-0a126263e9b1",
+            "source": {
+              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
+            },
+            "vertices": [
+              {
+                "x": 1520,
+                "y": 210
+              },
+              {
+                "x": 1730,
+                "y": 190
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
+            "source": {
+              "x": 1380,
+              "y": 250
+            },
+            "target": {
+              "cell": "1c7a1f7b-8e6c-4229-a957-d38681cfde31",
+              "port": "7cfdc3fb-849d-43aa-8572-bf3df3125c17"
+            },
+            "vertices": [
+              {
+                "x": 1840,
+                "y": 300
               }
             ]
           },
