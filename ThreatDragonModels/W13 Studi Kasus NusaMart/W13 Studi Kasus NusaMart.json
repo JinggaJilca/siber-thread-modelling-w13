@@ -1987,6 +1987,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04 Harga/stok,\norder & status transaksi",
+              "description": "Backend membaca harga dan stok dari database, menghitung nilai transaksi di sisi server, lalu menyimpan order berstatus Pending Payment serta memperbarui status transaksi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-04 Harga/stok,\norder & status transaksi"
+            ],
+            "id": "350e9f3f-390a-4198-9b00-c8e021130e31",
+            "source": {
+              "x": 1380,
+              "y": 580
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "144455a3-60d7-41c1-8e73-7e5f57793b4d"
+            },
+            "vertices": [
+              {
+                "x": 1700,
+                "y": 550
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
