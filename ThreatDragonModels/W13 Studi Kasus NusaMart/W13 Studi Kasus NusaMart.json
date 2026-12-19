@@ -2143,6 +2143,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-11 Notifikasi order\n& pembayaran",
+              "description": "Backend mengirimkan email konfirmasi pesanan dan status pembayaran ke pelanggan melalui layanan email transaksional eksternal",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-11 Notifikasi order\n& pembayaran"
+            ],
+            "id": "c8032147-4990-4122-9d8a-73c0bab48dcd",
+            "source": {
+              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "target": {
+              "cell": "020cb307-23ca-473b-b953-d9ac593650ed",
+              "port": "186630c4-ef11-4b64-ad7c-61113c3a3a19"
+            },
+            "vertices": [
+              {
+                "x": 1969,
+                "y": 1060
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
@@ -2622,7 +2674,7 @@
           {
             "position": {
               "x": 1320,
-              "y": 860.0000000000003
+              "y": 940.0000000000003
             },
             "size": {
               "width": 130,
