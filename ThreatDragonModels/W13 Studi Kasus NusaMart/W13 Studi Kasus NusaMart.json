@@ -1700,110 +1700,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Pengelolaan\nakun",
-              "description": "Mengubah isi profil dan pengelolaan alamat pengiriman pengguna",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Pengelolaan\nakun"
-            ],
-            "id": "5562bede-9922-473e-965f-5c6ce2ee89ec",
-            "source": {
-              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
-              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
-            },
-            "target": {
-              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
-              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
-            },
-            "vertices": [
-              {
-                "x": 1070,
-                "y": 70
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Login",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Login"
-            ],
-            "id": "292b254b-10c4-448f-a973-b08d2649b7ed",
-            "source": {
-              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
-              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
-            },
-            "target": {
-              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
-              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
-            },
-            "vertices": [
-              {
-                "x": 1000,
-                "y": 20
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-02 Validasi akun, sesi & profil",
               "description": "Backend memvalidasi kredensial akun (salted hash password) serta membaca/memperbarui data sesi, profil, dan alamat pelanggan di zona privat",
               "outOfScope": false,
@@ -2345,6 +2241,110 @@
               {
                 "x": 2460,
                 "y": 1180
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Login",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Login"
+            ],
+            "id": "292b254b-10c4-448f-a973-b08d2649b7ed",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "vertices": [
+              {
+                "x": 1000,
+                "y": 20
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Pengelolaan\nakun",
+              "description": "Mengubah isi profil dan pengelolaan alamat pengiriman pengguna",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Pengelolaan\nakun"
+            ],
+            "id": "5562bede-9922-473e-965f-5c6ce2ee89ec",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "b88e0e7d-f111-4023-9ad4-5bdd9f330136"
+            },
+            "vertices": [
+              {
+                "x": 1070,
+                "y": 70
               }
             ]
           },
