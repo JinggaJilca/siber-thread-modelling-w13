@@ -2302,58 +2302,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Query/update katalog & stok",
-              "description": "Backend API menyimpan dan membaca pembaruan data produk, harga, dan stok di database privat",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Query/update katalog & stok"
-            ],
-            "id": "592c0d0c-1eb6-4eaf-afd0-a8344215ae59",
-            "source": {
-              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
-              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
-            },
-            "target": {
-              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
-              "port": "207d0b42-cf9c-4913-8d13-b18eec363e54"
-            },
-            "vertices": [
-              {
-                "x": 1760,
-                "y": 360
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-10 Ambil media produk",
               "description": "Backend API mengunggah atau mengambil foto/media produk dari cloud object storage",
               "outOfScope": false,
@@ -2757,6 +2705,62 @@
               {
                 "x": 1290,
                 "y": 397
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Query/update katalog & stok,\nkelola akun staf",
+              "description": "Backend API menyimpan dan membaca pembaruan data produk, harga, stok, kelola akun di database privat",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Query/update katalog & stok,\nkelola akun staf"
+            ],
+            "id": "592c0d0c-1eb6-4eaf-afd0-a8344215ae59",
+            "source": {
+              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
+              "port": "acff3b4a-6669-40dc-90b9-e7e92c12913a"
+            },
+            "target": {
+              "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
+              "port": "207d0b42-cf9c-4913-8d13-b18eec363e54"
+            },
+            "vertices": [
+              {
+                "x": 1560,
+                "y": 340
+              },
+              {
+                "x": 1760,
+                "y": 340
               }
             ]
           },
