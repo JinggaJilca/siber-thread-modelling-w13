@@ -2709,6 +2709,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Akses dashboard\nadministrasi (MFA)",
+              "description": "Administrator masuk ke dashboard internal menggunakan password + OTP (MFA) untuk mengelola akun staf",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Akses dashboard\nadministrasi (MFA)"
+            ],
+            "id": "ce95e921-376e-47b2-9d2c-b91639698444",
+            "source": {
+              "cell": "43a41c61-9293-412c-94dd-917593884871",
+              "port": "dd935f14-b12d-44d0-b919-a3627b572aea"
+            },
+            "target": {
+              "cell": "c4410085-83c3-4d19-ae4e-0fa1767f73a8",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            },
+            "vertices": [
+              {
+                "x": 350,
+                "y": 710
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
