@@ -1729,6 +1729,58 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Pembaruan profil",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Pembaruan profil"
+            ],
+            "id": "5562bede-9922-473e-965f-5c6ce2ee89ec",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
+            },
+            "vertices": [
+              {
+                "x": 1010,
+                "y": 40
+              }
+            ]
+          },
+          {
             "position": {
               "x": 3075,
               "y": 571
@@ -1963,6 +2015,13 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -2380,6 +2439,52 @@
                 "y": 40
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 17,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Pengelolaan\nalamat pengiriman",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Pengelolaan\nalamat pengiriman"
+            ],
+            "id": "514195f4-1dc8-4231-ac7c-416b3c6bb8be",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
+            },
+            "target": {
+              "cell": "76a694d0-5113-4a1c-9320-66c1e0933a6d",
+              "port": "e617b079-6f25-4981-8f2b-2f92de27f80a"
+            }
           }
         ]
       },
