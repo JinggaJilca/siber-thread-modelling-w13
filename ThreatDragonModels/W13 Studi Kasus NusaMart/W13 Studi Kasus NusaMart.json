@@ -2302,58 +2302,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-09 Perubahan katalog,\nstok & data produk",
-              "description": "Permintaan perubahan deskripsi, harga, stok, dan kategori produk",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-09 Perubahan katalog,\nstok & data produk"
-            ],
-            "id": "3ab9c739-fd53-4c25-a950-45c728a6ec47",
-            "source": {
-              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
-              "port": "b34282fc-c254-47ed-92e6-03aef42eaa3e"
-            },
-            "target": {
-              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
-              "port": "d00b3011-6460-49aa-9ad9-369d002dd07f"
-            },
-            "vertices": [
-              {
-                "x": 1310,
-                "y": 397
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Query/update katalog & stok",
               "description": "Backend API menyimpan dan membaca pembaruan data produk, harga, dan stok di database privat",
               "outOfScope": false,
@@ -2757,6 +2705,58 @@
               {
                 "x": 350,
                 "y": 710
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-09 Perubahan katalog,\nstok & data produk, kelola akun",
+              "description": "Permintaan perubahan deskripsi, harga, stok, dan kategori produk",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-09 Perubahan katalog,\nstok & data produk, kelola akun"
+            ],
+            "id": "3ab9c739-fd53-4c25-a950-45c728a6ec47",
+            "source": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "b34282fc-c254-47ed-92e6-03aef42eaa3e"
+            },
+            "target": {
+              "cell": "306fd266-ed18-4e17-a95d-ddbaea345c95",
+              "port": "d00b3011-6460-49aa-9ad9-369d002dd07f"
+            },
+            "vertices": [
+              {
+                "x": 1290,
+                "y": 397
               }
             ]
           },
