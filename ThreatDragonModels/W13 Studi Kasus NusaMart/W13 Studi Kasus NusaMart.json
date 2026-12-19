@@ -1425,20 +1425,6 @@
               "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
             },
-            "vertices": [
-              {
-                "x": 690,
-                "y": 130
-              },
-              {
-                "x": 830,
-                "y": 130
-              },
-              {
-                "x": 980,
-                "y": 220
-              }
-            ],
             "tools": {
               "items": [
                 "boundary",
@@ -1463,7 +1449,21 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": [
+              {
+                "x": 690,
+                "y": 130
+              },
+              {
+                "x": 830,
+                "y": 130
+              },
+              {
+                "x": 980,
+                "y": 220
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -2549,66 +2549,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-07 Data Penerima",
-              "description": "Berisikan alamat, rincian pengiriman",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-07 Data Penerima"
-            ],
-            "id": "4a7fb372-dd6f-45cd-9998-fd179b3a6ce1",
-            "source": {
-              "x": 1450,
-              "y": 1000
-            },
-            "target": {
-              "cell": "f88dc33c-8c03-49fa-bc30-e6008742b1b3",
-              "port": "e201559a-84a6-4cb9-b486-8e13aea737f7"
-            },
-            "vertices": [
-              {
-                "x": 1760,
-                "y": 1080
-              },
-              {
-                "x": 2340,
-                "y": 1180
-              },
-              {
-                "x": 2990,
-                "y": 1030
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Respons status katalog,\norder & resi",
               "description": "Backend mengembalikan konfirmasi perubahan katalog/stok, daftar pesanan, dan status resi ke browser staf operasional",
               "outOfScope": false,
@@ -2850,6 +2790,66 @@
               {
                 "x": 390,
                 "y": 800
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-07 Data Penerima",
+              "description": "Berisikan alamat, rincian pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-07 Data Penerima"
+            ],
+            "id": "4a7fb372-dd6f-45cd-9998-fd179b3a6ce1",
+            "source": {
+              "cell": "4af9f0db-aee7-4a6b-9723-67bc9c9d50e4",
+              "port": "d00b3011-6460-49aa-9ad9-369d002dd07f"
+            },
+            "target": {
+              "cell": "f88dc33c-8c03-49fa-bc30-e6008742b1b3",
+              "port": "e201559a-84a6-4cb9-b486-8e13aea737f7"
+            },
+            "vertices": [
+              {
+                "x": 1730,
+                "y": 1120
+              },
+              {
+                "x": 2340,
+                "y": 1180
+              },
+              {
+                "x": 2990,
+                "y": 1030
               }
             ]
           },
