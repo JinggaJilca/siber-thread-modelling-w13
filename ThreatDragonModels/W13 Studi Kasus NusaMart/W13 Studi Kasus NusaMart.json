@@ -508,7 +508,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Customer Web\nApplication"
+                "text": "Customer Web\nApp"
               },
               "body": {
                 "stroke": "#333333",
@@ -604,7 +604,7 @@
             "id": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
             "data": {
               "type": "tm.Process",
-              "name": "Customer Web\nApplication",
+              "name": "Customer Web\nApp",
               "description": "Frontend yang diakses pelanggan melalui browser",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -615,6 +615,13 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
