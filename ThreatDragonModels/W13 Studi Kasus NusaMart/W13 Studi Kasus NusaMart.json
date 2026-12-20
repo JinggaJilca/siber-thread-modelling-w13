@@ -4165,58 +4165,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-11",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-11"
-            ],
-            "id": "c571c9b7-c082-4b68-8934-478ca1af35c2",
-            "source": {
-              "cell": "7295c5e2-b9fb-4006-9c84-363c2838fa25",
-              "port": "d6ede46c-3ef8-4f08-b756-aa9ccc373f96"
-            },
-            "target": {
-              "cell": "65172294-e40f-4a7c-a7e3-ed143f4982fe",
-              "port": "a820b6b8-635d-42ed-b399-b8466bbae82f"
-            },
-            "vertices": [
-              {
-                "x": -190,
-                "y": 940
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Cart Tervalidasi",
               "description": "",
               "outOfScope": false,
@@ -4405,7 +4353,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Order & nomimal",
+              "name": "Order & nominal",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -4419,7 +4367,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Order & nomimal"
+              "Order & nominal"
             ],
             "id": "4bcfbc66-cb22-4bf9-9678-0a49a666ce0d",
             "source": {
@@ -4431,58 +4379,6 @@
               "port": "62fd9b00-729b-4a9d-a9e9-fcf74fbe12cd"
             },
             "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F-06",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-06"
-            ],
-            "id": "0fa4a24b-3b24-486e-b379-2ff5fed5ce6b",
-            "source": {
-              "cell": "d5b80e9b-1f11-462a-b27d-00804df0b1f5",
-              "port": "ead42819-a2c2-418e-a7cd-8243b7d0913f"
-            },
-            "target": {
-              "cell": "584973c1-6f2f-4101-889e-8182486f56e6",
-              "port": "d1126164-8f82-4363-901b-ad1802229e0b"
-            },
-            "vertices": [
-              {
-                "x": -770,
-                "y": 650
-              }
-            ]
           },
           {
             "shape": "flow",
@@ -4824,6 +4720,109 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-11",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-11"
+            ],
+            "id": "c571c9b7-c082-4b68-8934-478ca1af35c2",
+            "source": {
+              "cell": "7295c5e2-b9fb-4006-9c84-363c2838fa25"
+            },
+            "target": {
+              "cell": "65172294-e40f-4a7c-a7e3-ed143f4982fe",
+              "port": "a820b6b8-635d-42ed-b399-b8466bbae82f"
+            },
+            "vertices": [
+              {
+                "x": -190,
+                "y": 940
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-06",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-06"
+            ],
+            "id": "0fa4a24b-3b24-486e-b379-2ff5fed5ce6b",
+            "source": {
+              "cell": "d5b80e9b-1f11-462a-b27d-00804df0b1f5",
+              "port": "ead42819-a2c2-418e-a7cd-8243b7d0913f"
+            },
+            "target": {
+              "cell": "584973c1-6f2f-4101-889e-8182486f56e6",
+              "port": "d1126164-8f82-4363-901b-ad1802229e0b"
+            },
+            "vertices": [
+              {
+                "x": -770,
+                "y": 650
+              }
+            ]
+          },
+          {
             "position": {
               "x": -625,
               "y": 33
@@ -5074,7 +5073,7 @@
             },
             "attrs": {
               "text": {
-                "text": "3.3\nBuat Order\nPenting"
+                "text": "3.3\nBuat Order\nPending"
               },
               "body": {
                 "stroke": "#333333",
@@ -5170,7 +5169,7 @@
             "id": "76599a30-c2c2-4836-8e17-b0cade3e7a09",
             "data": {
               "type": "tm.Process",
-              "name": "3.3\nBuat Order\nPenting",
+              "name": "3.3\nBuat Order\nPending",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -6619,7 +6618,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Konfirmasi order \n& instruksi pembayaran",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -6633,7 +6632,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Konfirmasi order \n& instruksi pembayaran"
             ],
             "id": "d6eaf423-26e3-41bd-985a-050ee3a6bf9e",
             "source": {
@@ -6643,7 +6642,12 @@
               "cell": "d5b80e9b-1f11-462a-b27d-00804df0b1f5",
               "port": "ead42819-a2c2-418e-a7cd-8243b7d0913f"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": -710,
+                "y": 395
+              }
+            ]
           },
           {
             "shape": "trust-boundary-curve",
