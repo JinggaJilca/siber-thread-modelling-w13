@@ -6858,12 +6858,12 @@
           },
           {
             "position": {
-              "x": 346,
-              "y": 110
+              "x": 321,
+              "y": 95
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 90
             },
             "attrs": {
               "text": {
@@ -7212,12 +7212,12 @@
           },
           {
             "position": {
-              "x": 346,
-              "y": 487
+              "x": 321,
+              "y": 477
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 90
             },
             "attrs": {
               "text": {
