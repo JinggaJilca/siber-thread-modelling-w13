@@ -508,7 +508,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Customer Web\nApp"
+                "text": "Customer Web\nApplication"
               },
               "body": {
                 "stroke": "#333333",
@@ -604,7 +604,7 @@
             "id": "b6cc4055-82c2-41ae-b7b0-9221733f1789",
             "data": {
               "type": "tm.Process",
-              "name": "Customer Web\nApp",
+              "name": "Customer Web\nApplication",
               "description": "Frontend yang diakses pelanggan melalui browser",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -618,6 +618,8 @@
             },
             "tools": {
               "items": [
+                "boundary",
+                "button-remove",
                 "boundary",
                 "button-remove"
               ],
