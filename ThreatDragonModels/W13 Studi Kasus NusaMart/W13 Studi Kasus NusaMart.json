@@ -2389,7 +2389,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -2406,7 +2406,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -2424,7 +2424,17 @@
             "target": {
               "cell": "126967f4-9cdc-41cb-a052-7e5899cb0659",
               "port": "207d0b42-cf9c-4913-8d13-b18eec363e54"
-            }
+            },
+            "vertices": [
+              {
+                "x": 1770,
+                "y": 630
+              },
+              {
+                "x": 1790,
+                "y": 630
+              }
+            ]
           },
           {
             "shape": "flow",
