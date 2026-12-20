@@ -6730,9 +6730,18 @@
             "vertices": []
           }
         ]
+      },
+      {
+        "id": 2,
+        "title": "DFD Level 2 - Katalog dan Persediaan Admin (Proses 2.0)",
+        "diagramType": "STRIDE",
+        "placeholder": "Deskripsi diagram STRIDE baru",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
       }
     ],
-    "diagramTop": 2,
+    "diagramTop": 3,
     "reviewer": "Kharisma Monika Dian Pertiwi, S.Kom., M.Kom.",
     "threatTop": 0
   }
