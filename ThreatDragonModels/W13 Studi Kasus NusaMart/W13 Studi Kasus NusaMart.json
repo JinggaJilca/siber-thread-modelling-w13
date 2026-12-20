@@ -4165,53 +4165,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-03 Checkout",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-03 Checkout"
-            ],
-            "id": "0844f4cc-8f49-47f3-a933-aa9dd86e0b1d",
-            "source": {
-              "x": -1130,
-              "y": 100
-            },
-            "target": {
-              "cell": "0faf0799-ddcc-4a68-b896-aad8114751a0",
-              "port": "d1126164-8f82-4363-901b-ad1802229e0b"
-            },
-            "vertices": []
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-11",
               "description": "",
               "outOfScope": false,
@@ -4499,7 +4452,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-03",
+              "name": "F-06",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -4513,7 +4466,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F-03"
+              "F-06"
             ],
             "id": "0fa4a24b-3b24-486e-b379-2ff5fed5ce6b",
             "source": {
@@ -4530,52 +4483,6 @@
                 "y": 650
               }
             ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F-04",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-04"
-            ],
-            "id": "fbf53e19-587c-4a5f-a300-f21377fd9986",
-            "source": {
-              "cell": "189d1d16-b80b-463b-a8c1-0198e1308aa7"
-            },
-            "target": {
-              "cell": "f92e6b23-530a-47da-a43c-5a69199076b1",
-              "port": "61860ec3-3ef8-4173-8142-308f5ab7bf53"
-            },
-            "vertices": []
           },
           {
             "shape": "flow",
@@ -4747,9 +4654,9 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
@@ -4764,7 +4671,12 @@
               "cell": "d5b80e9b-1f11-462a-b27d-00804df0b1f5",
               "port": "d1126164-8f82-4363-901b-ad1802229e0b"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": -940,
+                "y": 280
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -4815,8 +4727,110 @@
               {
                 "x": -760,
                 "y": 140
+              },
+              {
+                "x": -690,
+                "y": 100
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-03 Checkout",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-03 Checkout"
+            ],
+            "id": "0844f4cc-8f49-47f3-a933-aa9dd86e0b1d",
+            "source": {
+              "x": -1130,
+              "y": 100
+            },
+            "target": {
+              "cell": "0faf0799-ddcc-4a68-b896-aad8114751a0",
+              "port": "d1126164-8f82-4363-901b-ad1802229e0b"
+            },
+            "vertices": [
+              {
+                "x": -1110,
+                "y": 140
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-04"
+            ],
+            "id": "fbf53e19-587c-4a5f-a300-f21377fd9986",
+            "source": {
+              "cell": "189d1d16-b80b-463b-a8c1-0198e1308aa7"
+            },
+            "target": {
+              "cell": "f92e6b23-530a-47da-a43c-5a69199076b1",
+              "port": "61860ec3-3ef8-4173-8142-308f5ab7bf53"
+            },
+            "vertices": []
           },
           {
             "position": {
@@ -6690,10 +6704,11 @@
             "shape": "trust-boundary-curve",
             "width": 200,
             "height": 100,
+            "zIndex": 35,
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "Data Zone - External Service Zone",
+              "name": "Public Network - Application Zone",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -6701,7 +6716,7 @@
               "containedElements": []
             },
             "labels": [
-              "Data Zone - External Service Zone"
+              "Public Network - Application Zone"
             ],
             "id": "14884c03-088c-40e0-83fa-549a2dc17e5a",
             "source": {
@@ -6717,8 +6732,7 @@
                 "x": -970,
                 "y": 200
               }
-            ],
-            "zIndex": 35
+            ]
           }
         ]
       }
