@@ -1288,17 +1288,7 @@
                 "x": 300,
                 "y": 250
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -7350,6 +7340,6 @@
     ],
     "diagramTop": 3,
     "reviewer": "Kharisma Monika Dian Pertiwi, S.Kom., M.Kom.",
-    "threatTop": 2
+    "threatTop": 5
   }
 }
