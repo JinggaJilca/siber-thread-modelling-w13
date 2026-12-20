@@ -1391,31 +1391,6 @@
               "cell": "137576b1-d516-4e96-acba-8f95a9014865",
               "port": "a0a61c4c-c755-46ff-b799-d080781dadcb"
             },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            },
             "vertices": [
               {
                 "x": 690,
@@ -1604,7 +1579,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1621,7 +1596,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1806,7 +1781,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1823,7 +1798,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1858,7 +1833,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1875,7 +1850,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1898,6 +1873,10 @@
               {
                 "x": 1700,
                 "y": 550
+              },
+              {
+                "x": 1870,
+                "y": 400
               }
             ]
           },
@@ -2070,7 +2049,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -2087,7 +2066,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -2108,7 +2087,7 @@
             },
             "vertices": [
               {
-                "x": 2270,
+                "x": 2190,
                 "y": 920
               }
             ]
@@ -2294,7 +2273,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -2305,13 +2284,13 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-10 Ambil media produk",
+              "name": "F-10 Media produk",
               "description": "Backend API mengunggah atau mengambil foto/media produk dari cloud object storage",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -2319,7 +2298,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "F-10 Ambil media produk"
+              "F-10 Media produk"
             ],
             "id": "2968af0d-6ba6-4b34-aba9-b05a6778d313",
             "source": {
@@ -2338,6 +2317,10 @@
               {
                 "x": 1950,
                 "y": 340
+              },
+              {
+                "x": 2060,
+                "y": 520
               }
             ]
           },
