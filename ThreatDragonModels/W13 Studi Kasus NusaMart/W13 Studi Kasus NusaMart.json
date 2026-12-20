@@ -1620,17 +1620,7 @@
                 "x": 1820,
                 "y": 20
               }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
+            ]
           },
           {
             "shape": "flow",
@@ -2047,58 +2037,6 @@
               {
                 "x": 1070,
                 "y": 70
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F-06 Webhook status\npembayaran",
-              "description": "Payment Gateway mengirimkan notifikasi webhook status pembayaran dan referensi transaksi ke endpoint publik NusaMart untuk memperbarui status order",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "F-06 Webhook status\npembayaran"
-            ],
-            "id": "a02fed36-833f-40e8-b3dd-2701bb79fc9f",
-            "source": {
-              "cell": "22ead748-f5a2-4f40-b16a-76373456fe53",
-              "port": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
-            },
-            "target": {
-              "cell": "a0a901b1-1ac5-4b44-a8db-c9449dacbbc3",
-              "port": "d00b3011-6460-49aa-9ad9-369d002dd07f"
-            },
-            "vertices": [
-              {
-                "x": 2270,
-                "y": 920
               }
             ]
           },
@@ -2809,6 +2747,66 @@
               {
                 "x": 2990,
                 "y": 1030
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-06 Webhook status\npembayaran",
+              "description": "Payment Gateway mengirimkan notifikasi webhook status pembayaran dan referensi transaksi ke endpoint publik NusaMart untuk memperbarui status order",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-06 Webhook status\npembayaran"
+            ],
+            "id": "a02fed36-833f-40e8-b3dd-2701bb79fc9f",
+            "source": {
+              "cell": "22ead748-f5a2-4f40-b16a-76373456fe53",
+              "port": "4b0742da-c3dd-4d4c-a361-8c00545b2ecd"
+            },
+            "target": {
+              "cell": "137576b1-d516-4e96-acba-8f95a9014865",
+              "port": "e0408125-d486-4117-8fa1-d51ee631f81f"
+            },
+            "vertices": [
+              {
+                "x": 2540,
+                "y": 830
+              },
+              {
+                "x": 2210,
+                "y": 920
+              },
+              {
+                "x": 1640,
+                "y": 900
               }
             ]
           },
