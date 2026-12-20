@@ -4636,7 +4636,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -4653,7 +4653,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": true,
               "isPublicNetwork": true,
               "protocol": "HTTPS",
@@ -4727,10 +4727,6 @@
               {
                 "x": -760,
                 "y": 140
-              },
-              {
-                "x": -690,
-                "y": 100
               }
             ]
           },
